@@ -1,3 +1,7 @@
+Summary:
+This program is a ResNet50 RCNN neural network model trained to identify images of fruit(s) inside of a image, and creates a box with a label of what each fruit around that fruit in a copy of the inputted image. These files detail the steps to accomplish this.
+
+File Info:
 1) ResNet_Testing_Basic_Image_Identification.ipynb - testing ResNet50's standerd image detection of identification of images
 
 2) ResNet_Testing_Counting_Amounts.ipynb - testing ResNet50 and fastercrnn to count the amount of targeted objects in one image
