@@ -6,4 +6,6 @@
 
 4) ResNet_Training_Model.ipynb - how to train on your own set of data, to use instead of pretrain weights of ResNet50
 
-5) images.zip contains images of fruit to test with the code
+5) dataset.zip - a dataset just containing one catagory of images "apple" to be used in ResNet_Training_Model.ipynb
+
+6) images.zip contains images of fruit to test with the code
